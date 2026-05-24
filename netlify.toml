@@ -1,0 +1,14 @@
+# Netlify configuration file for The Local House Restaurant Website
+
+[build]
+  # The command that will compile the production-ready React applet
+  command = "npm run build"
+  
+  # The directory where Vite places compiled static html, js, and css assets
+  publish = "dist"
+
+# SPA routing configuration: redirects all traffic to index.html and lets React router / active states manage routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

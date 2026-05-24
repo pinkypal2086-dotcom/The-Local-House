@@ -1,0 +1,6 @@
+{
+  "name": "The Local House",
+  "description": "Premium, ultra-luxurious, high-end vegetarian dining destination in Naraingarh, Haryana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
